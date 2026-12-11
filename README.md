@@ -1,5 +1,13 @@
 # AlbaACollection-Manager
 
+<div align="center">
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-0369a1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <br>
+ <a href="#-configuration-system"><img src="https://img.shields.io/badge/PROFILES-ISOLATED-0891b2?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a> <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/FAQ-ANSWERS-65a30d?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a>
+ <br>
+ <a href="#-configuration-system"><img src="https://img.shields.io/badge/DEFAULTS-INCLUDED-16a34a?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=161b22" alt="DEFAULTS"></a> <a href="#-overview"><img src="https://img.shields.io/badge/OVERVIEW-DOCS-9333ea?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a>
+</div>
+
 AlbaACollection-Manager is a comprehensive, open‑source tool designed to help collectors, archivists, and hobbyists manage digital and physical collections with precision and ease. Whether you’re cataloguing rare books, artwork, vintage memorabilia, or any other items that require meticulous tracking, this application provides a clean, user‑friendly interface and a robust back‑end that scales with your growing needs. The project follows modern development practices, making it easy to contribute, customize, and extend.
 
 ---
